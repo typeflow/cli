@@ -5,7 +5,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/typeflow/typeflow"
+    "url": "https://github.com/typeflow/cli"
   },
   "bin": {
     "typeflow": "./dist/main.js"
@@ -24,13 +24,14 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "commander": "^15.0.0"
+    "commander": "^15.0.0",
+    "typeflowjs": "^0.0.1"
   },
   "peerDependencies": {
     "typescript": ">=5.0.0"
   },
   "optionalDependencies": {
-    "@typeflowjs/converters": "0.0.1"
+    "@typeflowjs/converters": "^0.0.1"
   },
   "engines": {
     "node": ">=20"
