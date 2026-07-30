@@ -20,7 +20,9 @@
   },
   "scripts": {
     "typeflow": "bun src/main.ts",
+    "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\"",
     "build": "bun scripts/build.ts",
+    "prepack": "bun run clean && bun run build",
     "typecheck": "tsc --noEmit",
     "lint": "oxlint .",
     "format": "oxfmt .",
